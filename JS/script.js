@@ -49,3 +49,12 @@ window.onclick = (event) => {
         document.body.style.overflow = "auto";
     }
 };
+
+function entrarPortfolio() {
+    const intro = document.getElementById("intro");
+    intro.classList.add("sair");
+
+    setTimeout(() => {
+        intro.style.display = "none";
+    }, 800);
+}
